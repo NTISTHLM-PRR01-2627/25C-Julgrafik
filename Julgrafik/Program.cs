@@ -15,6 +15,7 @@ while (Raylib.WindowShouldClose() == false)
 {
   Raylib.BeginDrawing();
   Raylib.ClearBackground(Color.SkyBlue);
+  // Rita tomte
   Raylib.DrawCircleV(circleCenter, 100, Color.Yellow);
   Raylib.DrawCircleV(eyeLeft, 10, Color.Black);
   Raylib.DrawCircleV(eyeRight, 10, Color.Black);
